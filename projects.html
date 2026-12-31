@@ -31,15 +31,28 @@ description: Projects by Philipp Leibner, from smartphone-based track monitoring
   <div class="text">
     <h3><span class="kicker">Track irregularities</span> From noise to realistic track</h3>
     <p>Simulations of rail vehicles need realistic track irregularities as input. Measured data is often unavailable, and irregularities generated from standardised power spectral densities miss many features of real track. We adapted a diffusion model to time series so that its results resemble measured track more closely.</p>
-    <p>We also work in the other direction and use machine learning to estimate track irregularities and wheel/rail forces from accelerations measured at the axle box.</p>
     <ul class="links">
       <li><a href="https://doi.org/10.1080/00423114.2025.2509774">Paper on the diffusion model</a>, 2025</li>
-      <li><a href="https://doi.org/10.1007/978-3-032-42822-6_6">Paper on monitoring with AI</a>, 2026</li>
     </ul>
   </div>
   <figure>
     <img src="/assets/img/noise-to-track.svg" width="720" height="480" loading="lazy" alt="Drawing: scattered squares gather into two wavy lines from left to right">
     <figcaption>Drawing of the idea: a diffusion model turns random noise into a track irregularity step by step.</figcaption>
+  </figure>
+</article>
+
+<article class="project" id="vehicle-dynamics-ai">
+  <div class="text">
+    <h3><span class="kicker">Vehicle dynamics with AI</span> What a few sensors can tell about a whole vehicle</h3>
+    <p>Most monitoring methods answer one question and need their own set of sensors. We trained a single type of neural network, a temporal convolutional network, on multibody simulations and real measurements. From a few acceleration sensors on the axle box or car body, it predicts track irregularities, wheel/rail forces and vehicle accelerations.</p>
+    <p>This could reduce the number of sensors a vehicle needs permanently. The work was published in the proceedings of the 29th IAVSD Symposium in Shanghai.</p>
+    <ul class="links">
+      <li><a href="https://doi.org/10.1007/978-3-032-42822-6_6">IAVSD paper</a>, 2026</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="/assets/img/few-to-many.svg" width="720" height="400" loading="lazy" alt="Drawing: one noisy line on the left fans out into three clean lines on the right">
+    <figcaption>Drawing of the idea: a few measured accelerations go in, several vehicle and track quantities come out.</figcaption>
   </figure>
 </article>
 
@@ -65,17 +78,17 @@ description: Projects by Philipp Leibner, from smartphone-based track monitoring
 
 <article class="project" id="railway-signal-alarm">
   <div class="text">
-    <h3><span class="kicker">Railway Signal Alarm</span> An app that notices when the signal changes</h3>
-    <p>Point the phone at the line and tap a signal. The app follows it and sounds an alarm when its aspect changes, for example from stop to proceed. It tells 62 classes of German signals and signs apart, and recognition runs entirely on the phone.</p>
-    <p>The app builds on the GERALD dataset and is currently in internal testing. It is an aid to try out, not a safety system.</p>
+    <h3><span class="kicker">Railway Signal Alarm</span> A driver assistance system on a phone</h3>
+    <p>This app is a tech demo and proof of concept for an advanced driver assistance system (ADAS) for trains. It recognises German signals in the camera image, highlights the track ahead and estimates which signals apply to it. When a tracked signal changes its aspect, the app sounds an alarm.</p>
+    <p>Recognition is trained on the GERALD dataset, tells 62 classes of signals and signs apart and runs entirely on the phone. The app is in internal testing and is not a safety system.</p>
   </div>
   <figure>
     <div class="phones">
-      <img src="/assets/img/signal-alarm-watch.webp" width="520" height="1018" loading="lazy" alt="App screen: a green signal beside the track is framed and labelled Ks 1">
-      <img src="/assets/img/signal-alarm-track.webp" width="520" height="1018" loading="lazy" alt="App screen: a red signal is being tracked, labelled Hp 0">
-      <img src="/assets/img/signal-alarm-alarm.webp" width="520" height="1018" loading="lazy" alt="App screen: alarm with the message Signal changed, from Hp 0 to Ks 1">
+      <img src="/assets/img/signal-alarm-rhine.webp" width="540" height="960" loading="lazy" alt="App screen on a line beside a river: the track ahead is highlighted in green, and a main and a distant signal are framed and labelled Hp 1 and Vr 1">
+      <img src="/assets/img/signal-alarm-stop.webp" width="540" height="960" loading="lazy" alt="App screen in a station: the signal for the highlighted track shows stop and is labelled Hp 0">
+      <img src="/assets/img/signal-alarm-change.webp" width="540" height="960" loading="lazy" alt="App screen: alarm with the message Signal changed, from Hp 0 to Hp 2">
     </div>
-    <figcaption>Recognise, track, alarm. The scene in these screens is computer-generated.</figcaption>
+    <figcaption>The app running on real cab view footage. Yellow warning signs mark the signals for the train's own track.</figcaption>
   </figure>
 </article>
 

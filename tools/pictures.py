@@ -79,5 +79,27 @@ def noise_to_track():
     svg("noise-to-track.svg", w, h, groups)
 
 
+def few_to_many():
+    """One noisy measured signal fans out into three clean quantities."""
+    rnd = random.Random(3)
+    w, h, groups = 720, 400, {}
+
+    def wave(x, k):
+        return 15 * math.sin(x / 31 + k) + 9 * math.sin(x / 13 + 2.3 * k)
+
+    for x in range(8, 300, 2):
+        fade = min(1, max(0, (x - 230) / 70))
+        y = h / 2 + (wave(x, 0.3) + rnd.gauss(0, 15)) * (1 - fade)
+        groups.setdefault("#8d949d", []).append(square(x, y, 3.4))
+    for k, mid, fill in ((0.8, 70, "#f3f5f7"), (2.6, 200, "#7ea2ff"), (4.4, 330, "#f3f5f7")):
+        for x in range(300, w - 8, 3):
+            t = min(1, (x - 300) / 130)
+            t = t * t * (3 - 2 * t)
+            y = h / 2 + (mid - h / 2) * t + wave(x, k) * 1.5 * t
+            groups.setdefault(fill, []).append(square(x, y, 3.4))
+    svg("few-to-many.svg", w, h, groups)
+
+
 heatmap(sys.argv[1])
+few_to_many()
 noise_to_track()

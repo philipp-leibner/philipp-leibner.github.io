@@ -108,6 +108,7 @@ figcaption { max-width: 42rem; margin-top: 0.8rem; color: var(--soft); font-size
 .ends { display: flex; justify-content: space-between; margin: 0.5rem 0; color: var(--soft); font-size: 0.85rem; line-height: 1.3; }
 .ends:first-child { margin-top: 0; }
 .phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; }
+.phones img { border-radius: 0.6rem; }
 .sites { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
 .after { padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--soft); }
 .after a { color: var(--ink); }
