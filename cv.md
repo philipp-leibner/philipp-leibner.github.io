@@ -12,7 +12,7 @@ description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute
   <dd>
     <b>Research associate and PhD candidate</b>
     <span>Institute for Rail Vehicles, RWTH Aachen University</span>
-    <p>PhD thesis on a new approach to monitoring lateral track irregularities. Project work on track monitoring.</p>
+    <p>PhD thesis: Vehicle-based Track- and Vehicle Dynamics Monitoring using Artificial Intelligence <span lang="de">(Fahrzeugbasierte Fahrweg- und Fahrzeugdynamiküberwachung mittels Künstlicher Intelligenz)</span></p>
   </dd>
 </dl>
 
@@ -54,7 +54,7 @@ description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute
 
 
 - Track Guiding Technology (Spurführungstechnik, SFZ III)
-- Digitalization in Rail Vehicle Technology (seminar, RV VII)
+- Digitalization in Rail Vehicle Technology (seminar, RV VII), a course I developed
 - Principles of Rail Vehicle Technology (RV I)
 
 </div>
