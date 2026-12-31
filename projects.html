@@ -1,0 +1,97 @@
+---
+title: Projects
+description: Projects by Philipp Leibner, from smartphone-based track monitoring and the GERALD signal dataset at RWTH Aachen University to the Railway Signal Alarm app and websites.
+---
+<p class="standfirst">Research projects from my work at the Institute for Rail Vehicles, and things I build in my own time.</p>
+
+<section class="group">
+<h2>At work</h2>
+
+<article class="project" id="smart-tram">
+  <div class="text">
+    <h3><span class="kicker">Smart.TRAM</span> What a tram ride reveals about the track</h3>
+    <p>Tram and light rail operators usually check their track by hand or with measuring vehicles that run only every few years. In this joint project with Siemens Mobility, we placed smartphones in Frankfurt's trams and light rail vehicles to record vibration and position during normal operation.</p>
+    <p>A digital twin based on open map data links the measurements to the track, so that changes become visible over time. The project was funded through the German transport ministry's mFUND programme and planned to run from October 2023 to September 2026.</p>
+    <ul class="links">
+      <li><a href="https://ifs-rwth-aachen.github.io/smarttram/">Project website</a> (in German)</li>
+      <li><a href="https://doi.org/10.36001/phmconf.2025.v17i1.4336">Paper on the digital twin</a>, 2025</li>
+      <li><a href="https://doi.org/10.4203/ccc.15.8.13">Paper on large-scale monitoring</a>, 2026</li>
+      <li><a href="https://doi.org/10.1109/mim.2025.11198885">Review of smartphone accelerometers</a>, 2025</li>
+    </ul>
+  </div>
+  <figure>
+    <div class="ends"><span>July 2025 at the top</span><span>January 2024 at the bottom</span></div>
+    <img src="/assets/img/track-quality-small.svg" width="520" height="256" alt="Grid of small squares showing track quality along five kilometres of track over about a year and a half. A section near kilometre 6.9 turns blue in the most recent months.">
+    <div class="ends"><span>5 km</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10 km</span></div>
+    <figcaption>Track quality along five kilometres. Larger squares mean larger height errors, and blue marks 6 mm and more. Redrawn from figure 8 in <a href="https://doi.org/10.36001/phmconf.2025.v17i1.4336">Goersch et al. (2025)</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>.</figcaption>
+  </figure>
+</article>
+
+<article class="project" id="track-irregularities">
+  <div class="text">
+    <h3><span class="kicker">Track irregularities</span> From noise to realistic track</h3>
+    <p>Simulations of rail vehicles need realistic track irregularities as input. Measured data is often unavailable, and irregularities generated from standardised power spectral densities miss many features of real track. We adapted a diffusion model to time series so that its results resemble measured track more closely.</p>
+    <p>We also work in the other direction and use machine learning to estimate track irregularities and wheel/rail forces from accelerations measured at the axle box.</p>
+    <ul class="links">
+      <li><a href="https://doi.org/10.1080/00423114.2025.2509774">Paper on the diffusion model</a>, 2025</li>
+      <li><a href="https://doi.org/10.1007/978-3-032-42822-6_6">Paper on monitoring with AI</a>, 2026</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="/assets/img/noise-to-track.svg" width="720" height="480" loading="lazy" alt="Drawing: scattered squares gather into two wavy lines from left to right">
+    <figcaption>Drawing of the idea: a diffusion model turns random noise into a track irregularity step by step.</figcaption>
+  </figure>
+</article>
+
+<article class="project" id="gerald">
+  <div class="text">
+    <h3><span class="kicker">GERALD</span> 5,000 images for recognising German signals</h3>
+    <p>Automated trains on existing lines have to recognise the signals that drivers see today. GERALD contains 5,000 images from cab view recordings with 33,554 annotated objects, mainly German light signals. It is openly available for research.</p>
+    <ul class="links">
+      <li><a href="https://doi.org/10.18154/RWTH-2024-02040">Dataset</a></li>
+      <li><a href="https://github.com/ifs-rwth-aachen/GERALD">Code on GitHub</a></li>
+      <li><a href="https://doi.org/10.1177/09544097231166472">Paper</a>, 2023</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="/assets/img/gerald-example.jpg" width="1280" height="720" loading="lazy" alt="View from a driver's cab onto a station throat, with light signals and signs marked by red boxes">
+    <figcaption>Annotated example from the dataset.</figcaption>
+  </figure>
+</article>
+</section>
+
+<section class="group">
+<h2>In my own time</h2>
+
+<article class="project" id="railway-signal-alarm">
+  <div class="text">
+    <h3><span class="kicker">Railway Signal Alarm</span> An app that notices when the signal changes</h3>
+    <p>Point the phone at the line and tap a signal. The app follows it and sounds an alarm when its aspect changes, for example from stop to proceed. It tells 62 classes of German signals and signs apart, and recognition runs entirely on the phone.</p>
+    <p>The app builds on the GERALD dataset and is currently in internal testing. It is an aid to try out, not a safety system.</p>
+  </div>
+  <figure>
+    <div class="phones">
+      <img src="/assets/img/signal-alarm-watch.webp" width="520" height="1018" loading="lazy" alt="App screen: a green signal beside the track is framed and labelled Ks 1">
+      <img src="/assets/img/signal-alarm-track.webp" width="520" height="1018" loading="lazy" alt="App screen: a red signal is being tracked, labelled Hp 0">
+      <img src="/assets/img/signal-alarm-alarm.webp" width="520" height="1018" loading="lazy" alt="App screen: alarm with the message Signal changed, from Hp 0 to Ks 1">
+    </div>
+    <figcaption>Recognise, track, alarm. The scene in these screens is computer-generated.</figcaption>
+  </figure>
+</article>
+
+<article class="project" id="websites">
+  <div class="text">
+    <h3><span class="kicker">Websites</span> Two sites for student groups in Aachen</h3>
+    <p>I designed and set up both with WordPress. <a href="https://stubdi.rwth-aachen.de/">Studentischer Besuchsdienst</a>, a student visiting service, was my first website. <a href="https://www.esg-aachen.de/">ESG Aachen</a>, the Protestant student community, was the second.</p>
+  </div>
+  <figure>
+    <div class="sites">
+      <a href="https://www.esg-aachen.de/"><img src="/assets/img/website-esg.jpg" width="960" height="540" loading="lazy" alt="Home page of ESG Aachen"></a>
+      <a href="https://stubdi.rwth-aachen.de/"><img src="/assets/img/website-stubdi.jpg" width="960" height="540" loading="lazy" alt="Logo of Studentischer Besuchsdienst Aachen on its website"></a>
+    </div>
+    <figcaption>ESG Aachen and Studentischer Besuchsdienst Aachen.</figcaption>
+  </figure>
+</article>
+
+<p class="after">I also publish small developer tools. They are listed under <a href="/software/">Software</a>.</p>
+</section>

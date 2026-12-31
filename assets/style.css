@@ -90,22 +90,27 @@ a.title:hover { color: inherit; text-decoration: underline; text-decoration-colo
 .links a:hover { color: var(--accent); }
 .more { display: inline-block; margin-top: 1.75rem; font-weight: 550; }
 
-/* Projects: running text */
-main > article { max-width: 42rem; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-main > article > h2 { margin-bottom: 1.1rem; font-size: 2.1rem; line-height: 1.12; letter-spacing: -0.015em; }
-main > article > p { font: 400 1.18rem/1.6 var(--serif); }
-main > article > p + p { margin-top: 1.1rem; }
-figure { width: min(60.5rem, 100vw - 3.5rem); margin: 2.25rem 0; }
-.narrow { width: 100%; }
-.narrow img { aspect-ratio: 720 / 400; object-fit: cover; }
+figure { margin: 2.25rem 0 0; }
 figcaption { max-width: 42rem; margin-top: 0.8rem; color: var(--soft); font-size: 0.9rem; line-height: 1.5; }
-.chart { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 0.9rem; color: var(--soft); font-size: 0.85rem; }
-.chart .y, .chart .x { display: flex; justify-content: space-between; }
-.chart .y { flex-direction: column; text-align: right; }
-.chart .x { grid-column: 2; }
-.related { margin-top: 1.75rem; }
-.related > p { margin-bottom: 0.4rem; font-weight: 550; }
-.related li + li { margin-top: 0.3rem; }
+
+/* Projects: text left, figure right, both starting on the same line */
+.group { margin-top: 3.5rem; }
+.group > h2 { padding-bottom: 0.8rem; border-bottom: 1px solid var(--line); font-size: 2rem; letter-spacing: -0.015em; }
+.project { display: grid; grid-template-columns: 5fr 6fr; gap: 1.5rem 3rem; align-items: start; padding: 2.25rem 0; scroll-margin-top: 0; }
+.project + .project { border-top: 1px solid var(--line); }
+.project > * { min-width: 0; margin: 0; }
+.project h3 { margin: 0 0 0.9rem; font: 600 1.6rem/1.2 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+.project .kicker { margin-top: -0.2rem; }
+.project .text p + p { margin-top: 0.8rem; }
+.project .links { margin-top: 1.1rem; }
+.project .links li + li { margin-top: 0.25rem; }
+.project .links a { margin: 0; }
+.ends { display: flex; justify-content: space-between; margin: 0.5rem 0; color: var(--soft); font-size: 0.85rem; line-height: 1.3; }
+.ends:first-child { margin-top: 0; }
+.phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.9rem; }
+.sites { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+.after { padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--soft); }
+.after a { color: var(--ink); }
 
 .cv { display: grid; grid-template-columns: 7rem 1fr; gap: 1.25rem 1.5rem; max-width: 44rem; margin: 0; }
 .cv dt, .cv dd p { color: var(--soft); }
@@ -114,7 +119,7 @@ figcaption { max-width: 42rem; margin-top: 0.8rem; color: var(--soft); font-size
 .cv dd p { margin-top: 0.2rem; }
 
 @media (max-width: 52rem) {
-  .split { grid-template-columns: 1fr; }
+  .split, .project { grid-template-columns: 1fr; }
 }
 @media (max-width: 38rem) {
   body { padding: 0 1.2rem; }
@@ -124,14 +129,6 @@ figcaption { max-width: 42rem; margin-top: 0.8rem; color: var(--soft); font-size
   .intro { grid-template-columns: 1fr; gap: 1.1rem; }
   .intro img { width: 6.5rem; }
   .intro p { font-size: 1.05rem; }
-  main > article > h2 { font-size: 1.75rem; }
-  main > article > p { font-size: 1.1rem; }
-  figure { width: 100%; }
-  .chart { grid-template-columns: 1fr; }
-  .chart .y { flex-direction: row; }
-  .chart .y span:first-child::before { content: "Top: "; }
-  .chart .y span:last-child::before { content: "Bottom: "; }
-  .chart .x { grid-column: 1; }
   .cv { grid-template-columns: 1fr; gap: 0; }
   .cv dd { margin-bottom: 1.1rem; }
 }
