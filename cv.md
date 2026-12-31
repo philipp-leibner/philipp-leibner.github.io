@@ -1,6 +1,6 @@
 ---
 title: CV
-description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute for Rail Vehicles, RWTH Aachen University.
+description: Curriculum vitae of Philipp Leibner, group lead for Wheel Rail Interaction and Vehicle Dynamics at the Institute for Rail Vehicles, RWTH Aachen University.
 ---
 <section class="split" markdown="1">
 <h2>Experience</h2>
@@ -8,6 +8,11 @@ description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute
 
 
 <dl class="cv">
+  <dt>Since October 2026</dt>
+  <dd>
+    <b>Group Lead, Wheel Rail Interaction and Vehicle Dynamics</b>
+    <span>Institute for Rail Vehicles, RWTH Aachen University</span>
+  </dd>
   <dt>Since 2021</dt>
   <dd>
     <b>Research associate and PhD candidate</b>
