@@ -1,14 +1,14 @@
 ---
-title: Research
-description: Philipp Leibner's research on smartphone-based track monitoring, generated track irregularities and railway signal detection at RWTH Aachen University.
+title: Projects
+description: Research projects by Philipp Leibner at RWTH Aachen University, including smartphone-based track monitoring in Smart.TRAM and the GERALD dataset of German railway signals.
 ---
-<p class="standfirst">My work sits between rail vehicle dynamics, measurement and machine learning. These are the three topics I have spent most time on.</p>
+<p class="standfirst">Three topics I have worked on at the Institute for Rail Vehicles, with the papers behind them.</p>
 
-<article id="track-monitoring" markdown="1">
+<article id="smart-tram" markdown="1">
 
-## <span class="kicker">Track monitoring</span> What a tram ride reveals about the track
+## <span class="kicker">Smart.TRAM</span> What a tram ride reveals about the track
 
-Tram and light rail operators usually check their track by hand or with measuring vehicles that run only every few years. In [Smart.TRAM](https://ifs-rwth-aachen.github.io/smarttram/), a joint project with Siemens Mobility, we placed smartphones in trams and light rail vehicles in Frankfurt to record vibration and position during normal operation. A digital twin based on open map data links the measurements to the track, so that changes become visible over time.
+Tram and light rail operators usually check their track by hand or with measuring vehicles that run only every few years. In Smart.TRAM, a joint project with Siemens Mobility, we placed smartphones in trams and light rail vehicles in Frankfurt to record vibration and position during normal operation. A digital twin based on open map data links the measurements to the track, so that changes become visible over time.
 
 <figure>
   <div class="chart">
@@ -24,6 +24,7 @@ The project was funded through the German transport ministry's mFUND programme a
 <div class="related" markdown="1">
 Read more
 
+- [Project website](https://ifs-rwth-aachen.github.io/smarttram/) (in German)
 - [Review of smartphone accelerometers](https://doi.org/10.1109/mim.2025.11198885), 2025
 - [Digital twin for tram and light rail infrastructure](https://doi.org/10.36001/phmconf.2025.v17i1.4336), 2025
 - [Large-scale monitoring with smartphone data](https://doi.org/10.4203/ccc.15.8.13), 2026
@@ -32,9 +33,14 @@ Read more
 
 <article id="track-irregularities" markdown="1">
 
-## <span class="kicker">Vehicle dynamics</span> From noise to realistic track irregularities
+## <span class="kicker">Track irregularities</span> From noise to realistic track irregularities
 
 Simulations of rail vehicles need realistic track irregularities as input. Measured data is often unavailable, and irregularities generated from standardised power spectral densities miss many features of real track. We adapted a diffusion model to time series so that it generates irregularities that resemble measured ones more closely.
+
+<figure class="narrow">
+  <img src="/assets/img/noise-to-track.svg" width="720" height="480" loading="lazy" alt="Drawing: scattered squares gather into two wavy lines from left to right">
+  <figcaption>Drawing of the idea: a diffusion model turns random noise into a track irregularity step by step.</figcaption>
+</figure>
 
 We also work in the other direction and use machine learning to estimate track irregularities and wheel/rail forces from accelerations measured at the axle box.
 
@@ -46,9 +52,9 @@ Read more
 </div>
 </article>
 
-<article id="signal-detection" markdown="1">
+<article id="gerald" markdown="1">
 
-## <span class="kicker">Signal detection</span> 5,000 images for recognising German signals
+## <span class="kicker">GERALD</span> 5,000 images for recognising German signals
 
 Automated trains on existing lines have to recognise the signals that drivers see today. GERALD is a dataset of 5,000 images from cab view recordings with 33,554 annotated objects, mainly German light signals. It is openly available for research.
 
@@ -60,6 +66,7 @@ Automated trains on existing lines have to recognise the signals that drivers se
 <div class="related" markdown="1">
 Read more
 
+- [Dataset download](https://doi.org/10.18154/RWTH-2024-02040)
 - [GERALD dataset paper](https://doi.org/10.1177/09544097231166472), 2023
 - [Obstacle detection on rail tracks](https://doi.org/10.1016/j.trpro.2023.11.498), 2023
 </div>

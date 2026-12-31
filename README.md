@@ -6,7 +6,7 @@ Source of <https://philipp-leibner.github.io>, a small Jekyll site without a the
 |---|---|
 | Papers | `_data/publications.yml` (kept in line with the Zotero collection of published papers) |
 | Repositories | `_data/software.yml` |
-| Research, CV | `research.md`, `cv.md` |
+| Projects, CV | `projects.md`, `cv.md` |
 | Introduction | `index.html` |
 | Pictures made of squares | `tools/pictures.py` |
 | Links, Search Console code | `_config.yml` |
