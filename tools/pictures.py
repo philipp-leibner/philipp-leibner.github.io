@@ -100,6 +100,61 @@ def few_to_many():
     svg("few-to-many.svg", w, h, groups)
 
 
+
+def shade(rgb, alpha):
+    """Colour on the black page, in 16 steps so that squares share paths."""
+    alpha = round(min(1, alpha) * 16) / 16
+    return "#" + "".join(f"{round(v * alpha):02x}" for v in rgb)
+
+
+INK, ACCENT = (243, 245, 247), (126, 162, 255)
+
+
+def polygon_wheel():
+    """An out-of-round wheel (deviation exaggerated) and its rim unrolled below."""
+    w, h, order, groups = 480, 300, 7, {}
+    cx, cy, radius = w / 2, 118, 92
+
+    def put(x, y, s, rgb, alpha):
+        groups.setdefault(shade(rgb, alpha), []).append(square(x, y, s))
+
+    dots = 190
+    for i in range(dots):
+        q = i / dots * math.tau
+        d = math.cos(order * q)
+        rim = radius * (1 + 0.055 * d)
+        put(cx + rim * math.cos(q), cy + rim * math.sin(q), 3.4, ACCENT if d > 0.45 else INK, 0.95)
+        put(cx + (rim - 8) * math.cos(q), cy + (rim - 8) * math.sin(q), 2.2, INK, 0.45)
+    for step in range(0, 66, 7):
+        for k in range(4):
+            q = k * math.pi / 2 + math.pi / 4
+            put(cx + step * math.cos(q), cy + step * math.sin(q), 2.6, INK, 0.4)
+    for x in range(12, w - 10, 3):
+        d = math.cos(order * (x - 12) / (w - 24) * math.tau)
+        put(x, 266 - 13 * d, 3, ACCENT if d > 0.45 else INK, 0.95)
+    svg("wheel-polygonisation.svg", w, h, groups)
+
+
+def ride_comfort():
+    """Rows of vibration over time, with calm stretches and rough ones."""
+    rnd = random.Random(5)
+    w, h, rows, groups = 480, 300, 17, {}
+    for r in range(rows):
+        y = (r + 1.1) / (rows + 0.6) * h
+        phase = [rnd.uniform(0, math.tau) for _ in range(3)]
+        for x in range(6, w - 4, 4):
+            u = x / w + r * 0.006
+            rough = math.exp(-(((u - 0.36) / 0.085) ** 2)) + 0.75 * math.exp(-(((u - 0.8) / 0.06) ** 2))
+            v = math.sin(x * 0.31 + phase[0]) + 0.7 * math.sin(x * 0.57 + phase[1])
+            v = v * rough * 9 + 1.4 * math.sin(x * 0.045 + phase[2])
+            hot = rough > 0.4
+            alpha = (0.35 + 0.55 * r / rows) * (1.2 if hot else 1)
+            groups.setdefault(shade(ACCENT if hot else INK, alpha), []).append(square(x, y - v, 3 if hot else 2.4))
+    svg("ride-comfort.svg", w, h, groups)
+
+
 heatmap(sys.argv[1])
+polygon_wheel()
+ride_comfort()
 few_to_many()
 noise_to_track()
