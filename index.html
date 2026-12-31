@@ -1,0 +1,25 @@
+---
+title: Philipp Leibner
+---
+<div class="intro">
+  <div>
+    <h1>Philipp Leibner</h1>
+    <p class="role">PhD candidate at the <a href="{{ site.institute }}">Institute for Rail Vehicles</a>, RWTH Aachen University</p>
+    <p>I work on track monitoring, rail vehicle dynamics and machine learning. Much of my research asks how well the condition of a track can be measured from vehicles in regular service, using sensors as simple as those in a smartphone.</p>
+  </div>
+  <img src="/assets/img/philipp-leibner.jpg" width="400" height="400" alt="Portrait of Philipp Leibner">
+</div>
+
+<figure class="strip">
+  <a href="/research/#track-monitoring"><img src="/assets/img/track-quality-strip.png" width="1293" height="357" alt="Heat map of longitudinal track quality along five kilometres of track, changing over about one and a half years"></a>
+  <figcaption>Track quality along five kilometres of light rail in Frankfurt, measured with smartphones. Distance runs left to right, time runs upwards, and brighter means larger height errors. Adapted from <a href="https://doi.org/10.36001/phmconf.2025.v17i1.4336">Goersch et al. (2025)</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>. <a href="/research/#track-monitoring">About this work</a></figcaption>
+</figure>
+
+<h2>Selected publications</h2>
+<ul class="pubs">
+{%- assign selected = site.data.publications | where: "selected", true %}
+{%- for pub in selected %}
+{% include publication.html pub=pub year=true %}
+{%- endfor %}
+</ul>
+<p><a href="/publications/">All publications</a></p>

@@ -1,0 +1,25 @@
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Philipp Leibner",
+      "alternateName": "Philipp Simon Leibner",
+      "url": {{ "/" | absolute_url | jsonify }},
+      "image": {{ "/assets/img/philipp-leibner.jpg" | absolute_url | jsonify }},
+      "description": {{ site.description | strip_newlines | jsonify }},
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Institute for Rail Vehicles, RWTH Aachen University",
+        "url": {{ site.institute | jsonify }}
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "RWTH Aachen University" }
+      ],
+      "knowsAbout": ["Track monitoring", "Rail vehicle dynamics", "Machine learning", "Railway signal detection"],
+      "sameAs": [{{ site.orcid | jsonify }}, {{ site.github | jsonify }}, {{ site.linkedin | jsonify }}]
+    }
+  }
+  </script>

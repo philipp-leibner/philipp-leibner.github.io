@@ -1,0 +1,82 @@
+# Newest first. "selected: true" also shows the paper on the home page.
+# "year" is the year of first publication, which can be earlier than the journal issue.
+- title: Rail Vehicle Dynamics and Track Irregularity Monitoring Using Artificial Intelligence
+  authors: [Philipp Leibner, Fabio Boehm, Michael Ebbers, Christian Schindler, Raphael Pfaff]
+  venue: Advances in Dynamics of Vehicles on Roads and Tracks IV, Lecture Notes in Mechanical Engineering
+  details: pp. 52–63
+  year: 2026
+  url: https://doi.org/10.1007/978-3-032-42822-6_6
+  selected: true
+
+- title: Large-Scale Monitoring of Urban Rail Infrastructure and Operations Using Smartphone Sensing Data
+  authors: [Philipp Leibner, Jannik Goersch, Raphael Pfaff]
+  venue: Proceedings of the Seventh International Conference on Railway Technology
+  year: 2026
+  url: https://doi.org/10.4203/ccc.15.8.13
+
+- title: Entwicklung eines integrierten digitalen Zwillings auf Basis von Open Data für die Gleisinstandhaltung mittels Smartphone Sensorik
+  lang: de
+  authors: [Philipp Leibner, Jannik Goersch, Benedikt Neubauer, Thomas Hempel, Christian Schindler, Raphael Pfaff]
+  venue: Proceedings of the 5th International Railway Symposium Aachen
+  year: 2026
+  url: https://publications.rwth-aachen.de/record/1027005
+
+- title: Development of a Scalable Digital Twin for Tram and Light-Rail Infrastructure based on Open Data for Early Prediction of Rail and Track Defects
+  authors: [Jannik Goersch, Philipp Leibner, Benedikt Neubauer, Thomas Hempel, Raphael Pfaff]
+  venue: Annual Conference of the PHM Society
+  details: 17(1)
+  year: 2025
+  url: https://doi.org/10.36001/phmconf.2025.v17i1.4336
+  open_access: true
+
+- title: Review of Smartphone Accelerometers for Usage in Research and Engineering
+  authors: [Philipp Leibner, Axel von Stillfried, Fabian Hampel, Christian Schindler]
+  venue: IEEE Instrumentation & Measurement Magazine
+  details: 28(7), pp. 44–51
+  year: 2025
+  url: https://doi.org/10.1109/mim.2025.11198885
+  selected: true
+
+- title: Generating realistic track irregularities using a diffusion model adapted for time series data
+  authors: [Philipp Leibner, Aaron Ketteler, Christian Schindler, Raphael Pfaff]
+  venue: Vehicle System Dynamics
+  details: 64(9), pp. 2104–2117
+  year: 2025
+  url: https://doi.org/10.1080/00423114.2025.2509774
+  open_access: true
+  selected: true
+
+- title: "GERALD: A novel dataset for the detection of German mainline railway signals"
+  authors: [Philipp Leibner, Fabian Hampel, Christian Schindler]
+  venue: "Proceedings of the Institution of Mechanical Engineers, Part F: Journal of Rail and Rapid Transit"
+  details: 237(10), pp. 1332–1342
+  year: 2023
+  url: https://doi.org/10.1177/09544097231166472
+  selected: true
+
+- title: "Obstacle detection on rail-tracks: Study on situations for requirement specification"
+  authors: [Fabian Hampel, Philipp Leibner, Harish Manjunatheswaran, Akke Schotten, Christian Schindler]
+  venue: Transportation Research Procedia
+  details: 72, pp. 884–891
+  year: 2023
+  url: https://doi.org/10.1016/j.trpro.2023.11.498
+  open_access: true
+
+- title: Potential of estimating track irregularities from in-service vehicles using smartphones
+  authors: [Philipp Leibner, Axel von Stillfried, Christian Schindler]
+  venue: Proceedings of the Fifth International Conference on Railway Technology
+  year: 2022
+  url: https://doi.org/10.4203/ccc.1.10.21
+
+- title: Horizontal curvature estimation of tram tracks using OpenStreetMap
+  authors: [Tobias Bettinger, Philipp Leibner, Christian Schindler]
+  venue: "Proceedings of the Institution of Mechanical Engineers, Part F: Journal of Rail and Rapid Transit"
+  details: 237(3), pp. 277–284
+  year: 2022
+  url: https://doi.org/10.1177/09544097221106851
+
+- title: Accuracy of smartphone accelerometers for evaluation of rail vehicles ride comfort
+  authors: [Maryam Berijanian, Fabian Hampel, Philipp Leibner, Christian Schindler]
+  venue: ETR, International Edition
+  details: 69, pp. 29–33
+  year: 2020

@@ -1,0 +1,27 @@
+- group: Research software and data
+  items:
+    - name: GERALD
+      url: https://github.com/ifs-rwth-aachen/GERALD
+      text: German Railway Lightsignal Dataset with 5,000 annotated images from cab view recordings, and Python tools to load them.
+      links:
+        - { title: Dataset, url: "https://doi.org/10.18154/RWTH-2024-02040" }
+        - { title: Paper, url: "https://doi.org/10.1177/09544097231166472" }
+    - name: PyRidy
+      url: https://github.com/ifs-rwth-aachen/PyRidy
+      text: Python library to import and process recordings made with Ridy, the institute's Android app for sensor measurements.
+      links:
+        - { title: Documentation, url: "https://pyridy.readthedocs.io/" }
+    - name: RWTH Colors
+      url: https://github.com/ifs-rwth-aachen/RWTH-Colors
+      text: RWTH Aachen University's corporate design colours as a Python package with matplotlib styles, and as files for CSS, LaTeX, Inkscape and draw.io.
+- group: Developer tools
+  items:
+    - name: opencode-vibe-acp
+      url: https://github.com/philipp-leibner/opencode-vibe-acp
+      text: OpenCode plugin that connects Mistral Vibe's own agent, as a model provider and as a tool.
+    - name: openchamber-system-monitor
+      url: https://github.com/philipp-leibner/openchamber-system-monitor
+      text: OpenChamber extension that shows CPU, memory, GPU and disk usage. I maintain this continuation of the original by fuchs-alexander.
+    - name: openchamber-vibe-status
+      url: https://github.com/philipp-leibner/openchamber-vibe-status
+      text: OpenChamber extension that shows the Mistral Vibe allowance and lets you pick Vibe's default model.
