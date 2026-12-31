@@ -1,4 +1,1 @@
-User-agent: *
-Disallow:
-
 Sitemap: https://philipp-leibner.github.io/sitemap.xml
