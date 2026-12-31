@@ -75,6 +75,7 @@ description: Curriculum vitae of Philipp Leibner, group lead for Wheel Rail Inte
   <dt>Machine learning</dt><dd>PyTorch, time series models, object detection, training on computing clusters (Slurm), models on the phone (ONNX, LiteRT)</dd>
   <dt>Data analysis</dt><dd>Polars, pandas, NumPy, SciPy, signal processing, map matching with OpenStreetMap</dd>
   <dt>Programming</dt><dd>Python, Kotlin, Dart, TypeScript, SQL, MATLAB/Simulink</dd>
+  <dt>Agentic engineering</dt><dd>Software development with AI coding agents, building plugins and skills for them (OpenCode, Agent Client Protocol)</dd>
   <dt>Apps and web</dt><dd>Android (Jetpack Compose), Flutter, FastAPI, PostgreSQL/PostGIS, Docker</dd>
   <dt>Design</dt><dd>Autodesk Inventor, SolidWorks</dd>
   <dt>Languages</dt><dd>German, English, Swedish</dd>
