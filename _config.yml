@@ -18,7 +18,7 @@ permalink: pretty
 plugins:
   - jekyll-sitemap
 include: [.nojekyll]
-exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, tools]
 
 defaults:
   - scope: { path: "" }

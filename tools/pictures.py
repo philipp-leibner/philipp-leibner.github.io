@@ -1,0 +1,83 @@
+"""Draws the square pictures in assets/img.
+
+Usage: uv run --with matplotlib --with pillow tools/pictures.py FIGURE8.png
+FIGURE8.png is the heat map from Goersch et al. (2025), CC BY 3.0 US,
+https://doi.org/10.36001/phmconf.2025.v17i1.4336
+"""
+import math
+import random
+import sys
+from pathlib import Path
+
+import numpy as np
+from matplotlib import colormaps
+from PIL import Image
+
+OUT = Path(__file__).parent.parent / "assets/img"
+PITCH = 8
+BLUE_FROM = 6  # mm
+
+
+def svg(name, w, h, groups):
+    paths = "".join(
+        f'<path fill="{fill}" d="{"".join(squares)}"/>' for fill, squares in sorted(groups.items())
+    )
+    (OUT / name).write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{paths}</svg>\n'
+    )
+
+
+def square(x, y, s):
+    return f"M{x - s / 2:.1f} {y - s / 2:.1f}h{s:.1f}v{s:.1f}h-{s:.1f}z"
+
+
+def heatmap(source):
+    # Panel of the figure: 5,000 to 10,000 m, colour scale 0 to 15 mm (viridis)
+    pixels = np.asarray(Image.open(source).convert("RGB"), float)[79:436, 212:1505]
+    scale = colormaps["viridis"](np.linspace(0, 1, 256))[:, :3] * 255
+    dist = ((pixels[:, :, None, :] - scale) ** 2).sum(-1)
+    value = dist.argmin(-1) / 255 * 15
+    value[dist.min(-1) > 150] = np.nan  # dashed station lines are not data
+
+    full = np.array([
+        [np.nanmedian(cell) for cell in np.array_split(band, 130, axis=1)]
+        for band in np.array_split(value, 32, axis=0)
+    ])
+    # For phones, the larger of two neighbours, so that no conspicuous place gets lost
+    small = np.maximum(full[:, ::2], full[:, 1::2])
+    for name, grid in (("track-quality.svg", full), ("track-quality-small.svg", small)):
+        groups = {}
+        rows, cols = grid.shape
+        for r in range(rows):
+            for c in range(cols):
+                v = grid[r, c]
+                blue = v >= BLUE_FROM
+                level = min(1, 0.16 + 0.84 * v / 11)
+                grey = round(255 * min(1, 0.2 + 0.62 * v / BLUE_FROM))
+                fill = "#7ea2ff" if blue else "#" + f"{grey // 16 * 17:02x}" * 3
+                size = 2 + 4.6 * math.sqrt(level)
+                groups.setdefault(fill, []).append(square((c + 0.5) * PITCH, (r + 0.5) * PITCH, size))
+        svg(name, cols * PITCH, rows * PITCH, groups)
+
+
+def noise_to_track():
+    rnd = random.Random(7)
+    w, h, groups = 720, 480, {}
+
+    def line(x, k):
+        return 34 * math.sin(x / 47 + k) + 21 * math.sin(x / 21 + 2 * k) + 9 * math.sin(x / 9.3 + k)
+
+    for k, mid in ((0.4, 165), (2.1, 315)):
+        for x in range(8, w - 8, 3):
+            order = min(1, max(0, (x / w - 0.12) / 0.6))
+            order = order * order * (3 - 2 * order)
+            for _ in range(3 if order < 0.95 else 1):
+                y = mid + line(x, k) + rnd.gauss(0, 1) * 85 * (1 - order)
+                if 6 < y < h - 6:
+                    fill = "#7ea2ff" if k > 1 and order > 0.75 else ("#f3f5f7" if order > 0.6 else "#8d949d")
+                    groups.setdefault(fill, []).append(square(x + rnd.uniform(-1, 1), y, 3.4))
+    svg("noise-to-track.svg", w, h, groups)
+
+
+heatmap(sys.argv[1])
+noise_to_track()

@@ -1,4 +1,4 @@
-# Newest first. "selected: true" also shows the paper on the home page.
+# Source: the Zotero collection "10.0 Erschiene Veröffentlichungen". Newest first. "selected: true" also shows the paper on the home page.
 # "year" is the year of first publication, which can be earlier than the journal issue.
 - title: Rail Vehicle Dynamics and Track Irregularity Monitoring Using Artificial Intelligence
   authors: [Philipp Leibner, Fabio Boehm, Michael Ebbers, Christian Schindler, Raphael Pfaff]
@@ -14,11 +14,18 @@
   year: 2026
   url: https://doi.org/10.4203/ccc.15.8.13
 
+- title: Vorhersage der Rad-Schiene Kräfte auf Basis von Achslagerbeschleunigungen mittels künstlicher Intelligenz
+  lang: de
+  authors: [Philipp Leibner, Fabio Boehm, Christian Schindler, Raphael Pfaff]
+  venue: Tagungsband der 21. Internationalen Schienenfahrzeugtagung Dresden
+  year: 2026
+
 - title: Entwicklung eines integrierten digitalen Zwillings auf Basis von Open Data für die Gleisinstandhaltung mittels Smartphone Sensorik
   lang: de
   authors: [Philipp Leibner, Jannik Goersch, Benedikt Neubauer, Thomas Hempel, Christian Schindler, Raphael Pfaff]
-  venue: Proceedings of the 5th International Railway Symposium Aachen
-  year: 2026
+  venue: 5th International Railway Symposium Aachen (IRSA 2025)
+  details: pp. 221–236
+  year: 2025
   url: https://publications.rwth-aachen.de/record/1027005
 
 - title: Development of a Scalable Digital Twin for Tram and Light-Rail Infrastructure based on Open Data for Early Prediction of Rail and Track Defects
@@ -45,6 +52,28 @@
   url: https://doi.org/10.1080/00423114.2025.2509774
   open_access: true
   selected: true
+
+- title: "Smart.TRAM: Smartphone-basierte Gleisüberwachung für eine digitalisierte Instandhaltungsplanung"
+  lang: de
+  authors: [Philipp Leibner, Jannik Goersch, Christian Schindler]
+  venue: Der Nahverkehr
+  details: 9/2024, pp. 65–67
+  year: 2024
+
+- title: Optimierung der Instandhaltung von Straßenbahngleisen durch eine intelligente Überwachung mittels Smartphone-Sensorik
+  lang: de
+  authors: [Philipp Leibner, Benedikt Neubauer, Lukas Stübinger, Thomas Hempel, Christian Schindler, Lothar Wolf]
+  venue: ETR
+  details: 5/2024, pp. 24–27
+  year: 2024
+
+- title: Optimierung der Instandhaltung von Straßenbahngleisen durch eine intelligente Überwachung mittels Smartphone-Sensorik
+  lang: de
+  authors: [Philipp Leibner, Lukas Stübinger, Thomas Hempel, Lothar Wolf, Christian Schindler]
+  venue: 4th International Railway Symposium Aachen (IRSA 2023)
+  details: pp. 527–540
+  year: 2023
+  url: https://publications.rwth-aachen.de/record/979851
 
 - title: "GERALD: A novel dataset for the detection of German mainline railway signals"
   authors: [Philipp Leibner, Fabian Hampel, Christian Schindler]
@@ -80,3 +109,12 @@
   venue: ETR, International Edition
   details: 69, pp. 29–33
   year: 2020
+  url: https://eurailpress-archiv.de/SingleView.aspx?show=2023625
+
+- title: "Schwingkomfortbewertungsverfahren: Historie und aktuell laufende Entwicklung methodischer Ansätze"
+  lang: de
+  authors: [Tobias Bettinger, Philipp Leibner, Martin Schwickert, Christian Schindler]
+  venue: 16. Internationale Schienenfahrzeugtagung Rad-Schiene
+  details: pp. 116–118
+  year: 2018
+  url: https://publications.rwth-aachen.de/record/749398

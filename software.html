@@ -2,8 +2,9 @@
 title: Software
 description: Open source software and datasets by Philipp Leibner, including GERALD, PyRidy and RWTH Colors.
 ---
-<p>Public repositories I created or maintain, on my own <a href="{{ site.github }}">GitHub account</a> and the <a href="https://github.com/ifs-rwth-aachen">institute's</a>.</p>
+<p class="standfirst">Public repositories I created or maintain, on my own <a href="{{ site.github }}">GitHub account</a> and the <a href="https://github.com/ifs-rwth-aachen">institute's</a>.</p>
 {%- for g in site.data.software %}
+<section class="split">
 <h2>{{ g.group }}</h2>
 <ul class="repos">
   {%- for r in g.items %}
@@ -16,4 +17,5 @@ description: Open source software and datasets by Philipp Leibner, including GER
   </li>
   {%- endfor %}
 </ul>
+</section>
 {%- endfor %}

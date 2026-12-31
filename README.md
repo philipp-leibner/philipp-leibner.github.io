@@ -4,12 +4,13 @@ Source of <https://philipp-leibner.github.io>, a small Jekyll site without a the
 
 | To change | Edit |
 |---|---|
-| Papers | `_data/publications.yml` |
+| Papers | `_data/publications.yml` (kept in line with the Zotero collection of published papers) |
 | Repositories | `_data/software.yml` |
 | Research, CV | `research.md`, `cv.md` |
 | Introduction | `index.html` |
+| Pictures made of squares | `tools/pictures.py` |
 | Links, Search Console code | `_config.yml` |
 
 Preview locally with `bundle install && bundle exec jekyll serve`. Pushing to `master` publishes the site.
 
-The font is Source Sans 3 (SIL Open Font License, see `assets/fonts/LICENSE.txt`).
+Fonts: Archivo and Source Serif 4, both under the SIL Open Font License (see `assets/fonts`).

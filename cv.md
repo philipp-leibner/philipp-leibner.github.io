@@ -2,7 +2,10 @@
 title: CV
 description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute for Rail Vehicles, RWTH Aachen University.
 ---
-## Experience
+<section class="split" markdown="1">
+<h2>Experience</h2>
+<div markdown="1">
+
 
 <dl class="cv">
   <dt>Since 2021</dt>
@@ -13,14 +16,20 @@ description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute
   </dd>
 </dl>
 
-## Education
+</div>
+</section>
+
+<section class="split" markdown="1">
+<h2>Education</h2>
+<div markdown="1">
+
 
 <dl class="cv">
   <dt>2021</dt>
   <dd>
     <b>M.Sc. Automation Engineering</b>
     <span>RWTH Aachen University</span>
-    <p>Thesis: Detection of selected mainline railway signals in Germany using neural networks</p>
+    <p>Thesis at the Institute of Automatic Control: Detection of selected mainline railway signals in Germany using neural networks</p>
   </dd>
   <dt>2019</dt>
   <dd>
@@ -36,16 +45,32 @@ description: Curriculum vitae of Philipp Leibner, PhD candidate at the Institute
   </dd>
 </dl>
 
-## Teaching
+</div>
+</section>
+
+<section class="split" markdown="1">
+<h2>Teaching</h2>
+<div markdown="1">
+
 
 - Track Guiding Technology (Spurführungstechnik, SFZ III)
 - Digitalization in Rail Vehicle Technology (seminar, RV VII)
 - Principles of Rail Vehicle Technology (RV I)
 
-## Skills
+</div>
+</section>
+
+<section class="split" markdown="1">
+<h2>Skills</h2>
+<div markdown="1">
+
 
 <dl class="cv">
   <dt>Programming</dt><dd>Python, MATLAB, Kotlin, Java</dd>
   <dt>Engineering</dt><dd>Simpack, MATLAB/Simulink, Autodesk Inventor, SolidWorks</dd>
   <dt>Languages</dt><dd>German, English, Swedish</dd>
 </dl>
+
+</div>
+</section>
+

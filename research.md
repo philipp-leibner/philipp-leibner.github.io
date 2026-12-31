@@ -2,31 +2,53 @@
 title: Research
 description: Philipp Leibner's research on smartphone-based track monitoring, generated track irregularities and railway signal detection at RWTH Aachen University.
 ---
-My research sits between rail vehicle dynamics, measurement and machine learning. These are the three topics I have worked on most.
+<p class="standfirst">My work sits between rail vehicle dynamics, measurement and machine learning. These are the three topics I have spent most time on.</p>
 
-## Track monitoring from vehicles in service
-{: #track-monitoring}
+<article id="track-monitoring" markdown="1">
+
+## <span class="kicker">Track monitoring</span> What a tram ride reveals about the track
 
 Tram and light rail operators usually check their track by hand or with measuring vehicles that run only every few years. In [Smart.TRAM](https://ifs-rwth-aachen.github.io/smarttram/), a joint project with Siemens Mobility, we placed smartphones in trams and light rail vehicles in Frankfurt to record vibration and position during normal operation. A digital twin based on open map data links the measurements to the track, so that changes become visible over time.
 
-The project was funded through the German transport ministry's mFUND programme and planned to run from October 2023 to September 2026.
-
-<figure class="plate">
-  <img src="/assets/img/track-quality-frankfurt.png" width="1724" height="548" loading="lazy" alt="Heat map with distance from 5,000 to 10,000 metres on the horizontal axis and dates from January 2024 to July 2025 on the vertical axis. A section near 6,900 metres gets clearly worse.">
-  <figcaption>Longitudinal track quality over about a year and a half. The arrows mark a section at 6,900 m where the quality changes. Figure from <a href="https://doi.org/10.36001/phmconf.2025.v17i1.4336">Goersch et al. (2025)</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>.</figcaption>
+<figure>
+  <div class="chart">
+    <div class="y"><span>July 2025</span><span>January 2024</span></div>
+    {% include heatmap.html %}
+    <div class="x"><span>5 km</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10 km</span></div>
+  </div>
+  <figcaption>Longitudinal track quality along five kilometres. Larger squares mean larger height errors, and blue marks values of 6 mm and more. Redrawn from figure 8 in <a href="https://doi.org/10.36001/phmconf.2025.v17i1.4336">Goersch et al. (2025)</a>, <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>.</figcaption>
 </figure>
 
-Related papers: [review of smartphone accelerometers](https://doi.org/10.1109/mim.2025.11198885), [digital twin for tram and light rail infrastructure](https://doi.org/10.36001/phmconf.2025.v17i1.4336), [large-scale monitoring with smartphone data](https://doi.org/10.4203/ccc.15.8.13)
+The project was funded through the German transport ministry's mFUND programme and planned to run from October 2023 to September 2026.
 
-## Track irregularities and vehicle dynamics
-{: #track-irregularities}
+<div class="related" markdown="1">
+Read more
 
-Simulations of rail vehicles need realistic track irregularities as input. Measured data is often unavailable, and irregularities generated from standardised power spectral densities miss many features of real track. We adapted a diffusion model to time series so that it generates irregularities that look and behave more like measured ones.
+- [Review of smartphone accelerometers](https://doi.org/10.1109/mim.2025.11198885), 2025
+- [Digital twin for tram and light rail infrastructure](https://doi.org/10.36001/phmconf.2025.v17i1.4336), 2025
+- [Large-scale monitoring with smartphone data](https://doi.org/10.4203/ccc.15.8.13), 2026
+</div>
+</article>
 
-Related papers: [diffusion model for track irregularities](https://doi.org/10.1080/00423114.2025.2509774), [vehicle dynamics and irregularity monitoring using AI](https://doi.org/10.1007/978-3-032-42822-6_6)
+<article id="track-irregularities" markdown="1">
 
-## Signal and obstacle detection
-{: #signal-detection}
+## <span class="kicker">Vehicle dynamics</span> From noise to realistic track irregularities
+
+Simulations of rail vehicles need realistic track irregularities as input. Measured data is often unavailable, and irregularities generated from standardised power spectral densities miss many features of real track. We adapted a diffusion model to time series so that it generates irregularities that resemble measured ones more closely.
+
+We also work in the other direction and use machine learning to estimate track irregularities and wheel/rail forces from accelerations measured at the axle box.
+
+<div class="related" markdown="1">
+Read more
+
+- [Diffusion model for track irregularities](https://doi.org/10.1080/00423114.2025.2509774), 2025
+- [Vehicle dynamics and irregularity monitoring using AI](https://doi.org/10.1007/978-3-032-42822-6_6), 2026
+</div>
+</article>
+
+<article id="signal-detection" markdown="1">
+
+## <span class="kicker">Signal detection</span> 5,000 images for recognising German signals
 
 Automated trains on existing lines have to recognise the signals that drivers see today. GERALD is a dataset of 5,000 images from cab view recordings with 33,554 annotated objects, mainly German light signals. It is openly available for research.
 
@@ -35,4 +57,10 @@ Automated trains on existing lines have to recognise the signals that drivers se
   <figcaption>Annotated example from the <a href="https://github.com/ifs-rwth-aachen/GERALD">GERALD dataset</a>.</figcaption>
 </figure>
 
-Related papers: [GERALD dataset](https://doi.org/10.1177/09544097231166472), [obstacle detection on rail tracks](https://doi.org/10.1016/j.trpro.2023.11.498)
+<div class="related" markdown="1">
+Read more
+
+- [GERALD dataset paper](https://doi.org/10.1177/09544097231166472), 2023
+- [Obstacle detection on rail tracks](https://doi.org/10.1016/j.trpro.2023.11.498), 2023
+</div>
+</article>
