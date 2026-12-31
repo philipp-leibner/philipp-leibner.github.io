@@ -71,8 +71,12 @@ description: Curriculum vitae of Philipp Leibner, group lead for Wheel Rail Inte
 
 
 <dl class="cv">
-  <dt>Programming</dt><dd>Python, MATLAB, Kotlin, Java</dd>
-  <dt>Engineering</dt><dd>Simpack, MATLAB/Simulink, Autodesk Inventor, SolidWorks</dd>
+  <dt>Rail vehicles</dt><dd>Multibody simulation with Simpack, analysis of running dynamics and track measurements</dd>
+  <dt>Machine learning</dt><dd>PyTorch, time series models, object detection, training on computing clusters (Slurm), models on the phone (ONNX, LiteRT)</dd>
+  <dt>Data analysis</dt><dd>Polars, pandas, NumPy, SciPy, signal processing, map matching with OpenStreetMap</dd>
+  <dt>Programming</dt><dd>Python, Kotlin, Dart, TypeScript, SQL, MATLAB/Simulink</dd>
+  <dt>Apps and web</dt><dd>Android (Jetpack Compose), Flutter, FastAPI, PostgreSQL/PostGIS, Docker</dd>
+  <dt>Design</dt><dd>Autodesk Inventor, SolidWorks</dd>
   <dt>Languages</dt><dd>German, English, Swedish</dd>
 </dl>
 
